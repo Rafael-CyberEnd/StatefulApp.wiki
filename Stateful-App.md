@@ -2,4 +2,4 @@ Stateful es un widget que puede cambiar dinámicamente, el estado del widget se 
 
 Esta practica consistía en crear una Stateful App añadiendo un botón el cual al presionar tiene que mostrar un texto.
 
-https://como-programar.net/wp-content/uploads/2021/03/flutter.png
+![image](https://user-images.githubusercontent.com/77692110/194112550-3014e55b-5f39-4816-8194-34bd4294ad92.png)
